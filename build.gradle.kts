@@ -1,13 +1,13 @@
 plugins {
-    val kotlinVersion = "2.4.21"
+    val kotlinVersion = "2.5.0"
 
     kotlin("jvm") version kotlinVersion
     kotlin("plugin.serialization") version kotlinVersion
     kotlin("plugin.spring") version kotlinVersion
 
-    id("org.springframework.boot") version "4.1.2"
+    id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
-    id("org.graalvm.buildtools.native") version "1.1.18"
+    id("org.graalvm.buildtools.native") version "1.1.20"
     id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
 }
 
@@ -41,24 +41,24 @@ repositories {
     mavenCentral()
     mavenLocal()
     maven {
-        url = uri("https://s01.oss.sonatype.org/content/repositories/snapshots/")
+        url = uri("https://central.sonatype.com/repository/maven-snapshots/")
     }
 }
 
 dependencies {
     val commonsVersion = "10.0.0-SNAPSHOT"
-    val cucumberVersion = "8.0.4"
+    val cucumberVersion = "8.1.0"
 
     implementation("cash.atto:commons-core:$commonsVersion")
     implementation("cash.atto:commons-spring-boot-starter:$commonsVersion")
-    implementation("com.google.cloud:google-cloud-kms:2.105.0")
+    implementation("com.google.cloud:google-cloud-kms:2.107.0")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json")
 
     implementation("org.springframework.boot:spring-boot-starter-actuator")
     implementation("org.springframework.boot:spring-boot-starter-webflux")
     annotationProcessor("org.springframework.boot:spring-boot-configuration-processor")
 
-    implementation("org.springdoc:springdoc-openapi-starter-webflux-ui:3.2.0")
+    implementation("org.springdoc:springdoc-openapi-starter-webflux-ui:3.2.1")
 
     implementation("io.projectreactor.kotlin:reactor-kotlin-extensions")
     implementation("org.jetbrains.kotlin:kotlin-reflect")
