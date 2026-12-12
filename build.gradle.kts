@@ -41,12 +41,12 @@ repositories {
     mavenCentral()
     mavenLocal()
     maven {
-        url = uri("https://s01.oss.sonatype.org/content/repositories/snapshots/")
+        url = uri("https://central.sonatype.com/repository/maven-snapshots/")
     }
 }
 
 dependencies {
-    val commonsVersion = "9.1.0"
+    val commonsVersion = "10.0.0-SNAPSHOT"
     val cucumberVersion = "8.1.0"
 
     implementation("cash.atto:commons-core:$commonsVersion")
